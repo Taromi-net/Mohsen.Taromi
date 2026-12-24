@@ -17,7 +17,7 @@ export default {
       path === "/robots.txt" ||
       path === "/sitemap.xml" ||
       path.startsWith("/.well-known/") ||
-      /\.(?:css|js|mjs|png|jpe?g|gif|webp|svg|ico|pdf|woff2?|ttf|otf|eot|xml|txt|json|webmanifest|map)$/i.test(path);
+      /\.(?:css|js|mjs|png|jpe?g|gif|webp|svg|ico|woff2?|ttf|otf|eot|xml|txt|json|webmanifest|map)$/i.test(path);
 
     if (
       country.toUpperCase() === "RO" &&
